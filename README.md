@@ -72,6 +72,9 @@ O guia completo, escrito para quem não é astrônomo, está em [docs/COMO-FUNCI
 
 ## Próximos passos
 
+O plano completo para retomar está em [docs/ROTEIRO.md](docs/ROTEIRO.md). São três frentes: estrelas variáveis no catálogo VSX, candidato a planeta no ExoFOP e NASA Exoplanet Watch. Depois delas, um artigo sobre a ferramenta no JOSS.
+
+
 - **Cadastros que só uma pessoa pode fazer**, com o passo a passo: [CADASTROS.md](CADASTROS.md).
 - Rodar o resto da lista de anãs vermelhas sem nada conhecido, com mais setores.
 - Levar qualquer sinal que passe em todos os testes ao fórum do Planet Hunters TESS. Só depois disso, enviar como CTOI ao ExoFOP.

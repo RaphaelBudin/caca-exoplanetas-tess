@@ -1,0 +1,11 @@
+TIC 261136679  |  dados: SPOC, setores [64, 65, 66, 67]  |  68627 pontos
+nomes: TIC 261136679, 2MASS J05370988-8028090, CD-80 195, CPD-80 161, Gaia DR2 4623036865373793408, Gaia DR3 4623036865373793408, GJ 9189, HD 39091, HIP 2639
+conhecidos: TOIs=['TOI 144.01'], CTOIs=[], confirmados=['pi Men c', 'pi Men d', 'HD 39091 b']
+estrela: Tmag=5.1054  Teff=5992.1 K  raio=1.14889 R_Sol  contaminação=0.000375
+
+Sinal 1: período 6.26785 d | profundidade 306 ppm | duração 2.88 h | SNR ~66.8 | SDE 30.5 | trânsitos com dados 17 | raio ~2.2 R_Terra
+   => REDESCOBERTA de TOI 144.01 (P conhecido 6.2678 d; achado = mesmo período)
+Sinal 2: período 21.15715 d | profundidade 118 ppm | duração 4.10 h | SNR ~14.7 | SDE 6.6 | trânsitos com dados 3 | raio ~1.4 R_Terra
+   => nada significativo
+   ! pico do periodograma fraco (SDE 6.6 < 9.0)
+   ! ímpar e par diferem 12.1 sigma: cheiro de binária eclipsante

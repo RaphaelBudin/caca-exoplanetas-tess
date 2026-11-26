@@ -1,0 +1,14 @@
+TIC 150428135  |  dados: SPOC, setores [3, 4, 5, 6, 7]  |  74434 pontos
+nomes: TIC 150428135, 2MASS J06282325-6534456, APASS 31812705, Gaia DR2 5284517766615492736, Gaia DR3 5284517766615850752, TOI-700, UCAC4 123-010026, WISE J0
+conhecidos: TOIs=['TOI 700.01', 'TOI 700.02', 'TOI 700.03', 'TOI 700.04'], CTOIs=[], confirmados=['TOI-700 b', 'TOI-700 c', 'TOI-700 e', 'TOI-700 d']
+estrela: Tmag=10.9102  Teff=3494.0 K  raio=0.419457 R_Sol  contaminação=0.010931
+
+Sinal 1: período 16.05111 d | profundidade 2633 ppm | duração 1.22 h | SNR ~22.9 | SDE 26.7 | trânsitos com dados 6 | raio ~2.3 R_Terra
+   => REDESCOBERTA de TOI 700.01 (P conhecido 16.0511 d; achado = mesmo período)
+Sinal 2: período 9.97820 d | profundidade 667 ppm | duração 1.94 h | SNR ~9.2 | SDE 8.2 | trânsitos com dados 10 | raio ~1.2 R_Terra
+   => REDESCOBERTA de TOI 700.03 (P conhecido 9.9773 d; achado = mesmo período)
+   ! pico do periodograma fraco (SDE 8.2 < 9.0)
+Sinal 3: período 22.68287 d | profundidade 711 ppm | duração 0.72 h | SNR ~4.3 | SDE 5.7 | trânsitos com dados 5 | raio ~1.2 R_Terra
+   => nada significativo
+   ! SNR 4.3 abaixo de 7.1: provavelmente ruído
+   ! pico do periodograma fraco (SDE 5.7 < 9.0)
